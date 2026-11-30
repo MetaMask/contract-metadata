@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="84" cy="34" r="78">
+      <stop offset="0" stop-color="#006546"/>
+      <stop offset="0.45" stop-color="#00412D"/>
+      <stop offset="0.8" stop-color="#001510"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="glow2" gradientUnits="userSpaceOnUse" cx="44" cy="104" r="52">
+      <stop offset="0" stop-color="#00BC84" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#00BC84" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="64">
+      <stop offset="0.7" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="#000000"/>
+  <circle cx="64" cy="64" r="64" fill="url(#glow)"/>
+  <circle cx="64" cy="64" r="64" fill="url(#glow2)"/>
+  <circle cx="64" cy="64" r="64" fill="url(#vignette)"/>
+  <circle cx="64" cy="64" r="63.2" fill="none" stroke="#00BC84" stroke-opacity="0.5" stroke-width="1.6"/>
+  <path fill="#00BC84" transform="translate(64 64) scale(1.46) translate(-95.94 -78.97)" d="M 95.94 63.5 c -8.93 0 -17.14 -3.06 -23.66 -8.19 c 5.12 6.52 8.19 14.73 8.19 23.66 s -3.06 17.14 -8.19 23.66 c 6.52 -5.12 14.73 -8.19 23.66 -8.19 s 17.14 3.06 23.66 8.19 c -5.12 -6.52 -8.19 -14.73 -8.19 -23.66 s 3.06 -17.14 8.19 -23.66 c -6.51 5.12 -14.73 8.19 -23.66 8.19 Z"/>
+</svg>
