@@ -1,0 +1,7 @@
+{
+  "name": "Zentaro",
+  "symbol": "ZNTR",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x00000305be224B5D0E5ce89D91ae512ce8227955.svg"
+}
