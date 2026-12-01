@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:8453/erc20:0x51C0Acb0D34DC755a90292625d5Fc83FEAf05516.png",
+  "name": "Humanode",
+  "symbol": "HMND",
+  "decimals": 18,
+  "erc20": true
+}
