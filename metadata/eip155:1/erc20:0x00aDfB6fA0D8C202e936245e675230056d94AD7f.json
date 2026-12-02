@@ -1,0 +1,7 @@
+{
+  "name": "FrostyRips",
+  "symbol": "FROSTY",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:1/erc20:0x00aDfB6fA0D8C202e936245e675230056d94AD7f.svg"
+}
