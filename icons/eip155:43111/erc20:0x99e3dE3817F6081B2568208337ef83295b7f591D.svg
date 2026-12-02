@@ -1,8 +1,8 @@
 <svg
   fill="none"
-  height="20"
+  height="256"
   viewBox="0 0 20 20"
-  width="20"
+  width="256"
   xmlns="http://www.w3.org/2000/svg"
 >
   <rect fill="#FF6C15" height="20" rx="10" width="20" />
