@@ -1,0 +1,7 @@
+{
+  "name": "Usdt.A",
+  "symbol": "USDT.A",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x9B85a2f589812E2eDc4d7f8662d6D06bB9D49FDf.svg"
+}
