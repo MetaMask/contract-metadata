@@ -38,6 +38,14 @@ const FORBIDDEN_PATTERNS = [
   [/<image\b/i, '<image> element (embedded rasters are not allowed)'],
   [/url\(\s*["']?\s*(?!#)/i, 'external url() reference'],
   [/@import\b/i, 'CSS @import'],
+  // Filter effects (Figma drop shadows, blurs) render as a garbled glyph in
+  // MetaMask Mobile: react-native-svg on Android crops the filter output using
+  // the filter region times the screen density and ignores the viewBox scale
+  // (this is what broke the Monad network logo). Export flat paths instead.
+  [/<filter\b/i, '<filter> element (garbled by react-native-svg on Android)'],
+  [/<fe[A-Z][A-Za-z]*\b/, 'filter primitive <fe...> (garbled by react-native-svg on Android)'],
+  [/\sfilter\s*=\s*["']/i, 'filter="..." attribute (garbled by react-native-svg on Android)'],
+  [/(?:^|[;{\s"'])filter\s*:\s*(?:url|drop-shadow|blur)\s*\(/i, 'CSS filter: property (garbled by react-native-svg on Android)'],
 ];
 
 function parseCaip2(chainId) {
