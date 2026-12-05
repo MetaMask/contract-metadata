@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x2Bf84642a3F5EC5d9b8d5D67179A968fD89e2AC3.png",
+  "name": "Wave",
+  "symbol": "WAVE",
+  "decimals": 18,
+  "erc20": true
+}
