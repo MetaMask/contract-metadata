@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:8453/erc20:0xB614b287dA2BD9574181cF9CCA8D049d26AF22d0.png",
+  "name": "Gourdes",
+  "symbol": "GOURDES",
+  "decimals": 18,
+  "erc20": true
+}
