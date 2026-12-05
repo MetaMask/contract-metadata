@@ -1,0 +1,7 @@
+{
+  "name": "Saudi Coin",
+  "decimals": 18,
+  "symbol": "SAR",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x1977514f6547dE3561c1b2F712140e055Ab3f233.png"
+}
