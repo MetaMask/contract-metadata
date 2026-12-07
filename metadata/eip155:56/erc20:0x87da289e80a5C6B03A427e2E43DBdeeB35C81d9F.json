@@ -1,0 +1,7 @@
+{
+  "name": "BEE Eco",
+  "symbol": "BEECO",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x87da289e80a5C6B03A427e2E43DBdeeB35C81d9F.png"
+}
