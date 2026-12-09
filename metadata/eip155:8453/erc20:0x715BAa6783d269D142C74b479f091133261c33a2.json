@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:8453/erc20:0x715BAa6783d269D142C74b479f091133261c33a2.png",
+  "name": "WrappedTARI",
+  "symbol": "wTARI",
+  "decimals": 18,
+  "erc20": true
+}
