@@ -1,6 +1,6 @@
 {
   "logo": "./icons/eip155:5042/erc20:0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38.svg",
-  "name": "XTEN",
+  "name": "Extended",
   "symbol": "XTEN",
   "decimals": 6,
   "erc20": true
