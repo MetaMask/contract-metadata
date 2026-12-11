@@ -1,0 +1,7 @@
+{
+  "name": "NEXMINOVA",
+  "symbol": "NEXM",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xc797c5a930A14A9373849996e7DDfF0099bBbbA5.png"
+}
