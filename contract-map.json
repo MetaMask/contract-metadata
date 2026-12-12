@@ -1,4 +1,11 @@
 {
+  "0x53b86EAaaC979bB9fB7b6eE3E958DCbe1C9C3a1E": {
+    "name": "AlohaPay",
+    "logo": "aloha.png",
+    "erc20": true,
+    "symbol": "ALOHA",
+    "decimals": 18
+  },
   "0x14778860E937f509e651192a90589dE711Fb88a9": {
     "name": "Cyber",
     "logo": "cyber.svg",
