@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x7A58546971cEb0097F4E54ac3D671143Fcd88fB7.png",
+  "name": "Universal Settlement Digital Token",
+  "symbol": "USD\u20ae",
+  "decimals": 18,
+  "erc20": true
+}
