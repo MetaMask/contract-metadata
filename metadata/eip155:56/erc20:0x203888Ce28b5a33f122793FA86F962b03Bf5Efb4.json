@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x203888Ce28b5a33f122793FA86F962b03Bf5Efb4.svg",
+  "name": "Celery",
+  "symbol": "CELERY",
+  "decimals": 18,
+  "erc20": true
+}
