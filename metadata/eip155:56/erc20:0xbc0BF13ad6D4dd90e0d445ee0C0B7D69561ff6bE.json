@@ -1,0 +1,170 @@
+{
+  "name": "One Basis Share",
+  "symbol": "OBS",
+  "decimals": 18,
+  "erc20": true,
+  "chainId": 56,
+  "network": "BNB Smart Chain (BEP-20)",
+  "contract": "0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE",
+  "logo": "https://gateway.pinata.cloud/ipfs/bafkreibhoxzwnznycnw3z43zqp3c5e5i3j3xc7ef3mmw25fh6uk7a55n6y",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://obs-coin.netlify.app/"
+    },
+    {
+      "name": "website_alt",
+      "url": "https://obs-pro.netlify.app/"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/Jjclub8"
+    },
+    {
+      "name": "twitter",
+      "url": "https://x.com/SMalekiradX2"
+    },
+    {
+      "name": "email",
+      "url": "mailto:hakanpakan6@gmail.com"
+    },
+    {
+      "name": "bscscan_verified_contract",
+      "url": "https://bscscan.com/token/0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE#code"
+    }
+  ],
+  "listings": {
+    "verified_blue_tick": [
+      {
+        "platform": "BlockSpot",
+        "url": "https://blockspot.io/coin/one-basis-share-obs/"
+      }
+    ],
+    "major_platforms": [
+      {
+        "platform": "CoinRanking",
+        "url": "https://coinranking.com/coin/ezIUTEjh_+onebasisshare-obs"
+      },
+      {
+        "platform": "ICOHolder",
+        "url": "https://icoholder.com/en/one-basis-share-1104668"
+      }
+    ],
+    "exchanges": [
+      {
+        "platform": "MintMe Exchange",
+        "url": "https://www.mintme.com/token/OneBasisShare"
+      },
+      {
+        "platform": "PancakeSwap",
+        "url": "https://pancake.xyz/swap?outputCurrency=0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE/"
+      },
+      {
+        "platform": "KyberSwap",
+        "url": "https://kyberswap.com/swap/bnb/-to-0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be?r=geckoterminal"
+      },
+      {
+        "platform": "ApeSwap",
+        "url": "https://apeswap.finance/?outputCurrency=0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be"
+      }
+    ],
+    "trackers_and_dex": [
+      {
+        "platform": "GeckoTerminal",
+        "url": "https://www.geckoterminal.com/bsc/pools/0x133e68ea5d0d0bcc298acca69907522651a4e504"
+      },
+      {
+        "platform": "DEX Screener",
+        "url": "https://dexscreener.com/bsc/0x75da974763417669072352b060ece1a15171a3a7"
+      },
+      {
+        "platform": "CoinMarketCap DEX",
+        "url": "https://dex.coinmarketcap.com/token/bsc/0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be/"
+      },
+      {
+        "platform": "OKX Web3",
+        "url": "https://web3.okx.com/token/bsc/0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be?ref=COINGECKOREF"
+      },
+      {
+        "platform": "Coinbase Wallet",
+        "url": "https://wallet.coinbase.com/price/token-base-0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be?utm_campaign=geckoterminal&utm_source=base.app"
+      },
+      {
+        "platform": "Dextools",
+        "url": "https://www.dextools.io/app/bnb/pair-explorer/0x7cbbeb945ae545a4ba79127384c39f573f20022b"
+      },
+      {
+        "platform": "PooCoin",
+        "url": "https://poocoin.app/tokens/0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be"
+      },
+      {
+        "platform": "Bubblemaps",
+        "url": "https://v2.bubblemaps.io/map?address=0xbc0bf13ad6d4dd90e0d445ee0c0b7d69561ff6be&chain=bsc"
+      }
+    ],
+    "community_listing_platforms": [
+      {
+        "platform": "CoinRadar",
+        "url": "https://coinradar.fun/TokenPage?slug=one-basis-share-mx8tbwpu"
+      },
+      {
+        "platform": "CoinBoom",
+        "url": "https://coinboom.net/binance/0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE"
+      },
+      {
+        "platform": "CoinGem",
+        "url": "https://coingem.com/binance/0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE"
+      },
+      {
+        "platform": "CoinDizzy",
+        "url": "https://coindizzy.com/binance/0xbc0BF13ad6D4dd90e0d445ee0C0B7D69561ff6bE"
+      },
+      {
+        "platform": "CoinMooner",
+        "url": "https://coinmooner.com/coins/one-basis-share-obs-1"
+      },
+      {
+        "platform": "TokenRocket",
+        "url": "https://tokenrocket.one/coin/982"
+      },
+      {
+        "platform": "CoinBuzzer",
+        "url": "https://coinbuzzer.me/coin/1184"
+      },
+      {
+        "platform": "CoinSniper",
+        "url": "https://coinsniper.net/coin/95742"
+      },
+      {
+        "platform": "CoinCatapult",
+        "url": "https://www.coincatapult.com/coin/one-basis-share-obs-bc0bf1"
+      },
+      {
+        "platform": "FreshCoins",
+        "url": "https://www.freshcoins.io/coins/one-basis-share"
+      },
+      {
+        "platform": "CryptoTips4All",
+        "url": "https://cryptotips4all.com/coin/detail/7701"
+      },
+      {
+        "platform": "CoinMun",
+        "url": "https://coinmun.com/coins/one-basis-share"
+      },
+      {
+        "platform": "CoinScope",
+        "url": "https://www.coinscope.co/coin/90-obs"
+      },
+      {
+        "platform": "CoinScope Cyberscan",
+        "url": "https://www.coinscope.co/coin/90-obs/cyberscan"
+      },
+      {
+        "platform": "CoinVote",
+        "url": "https://coinvote.cc/coin/One-Basis-Share"
+      }
+    ]
+  },
+  "description": "@2026 One Basis Share (OBS) GLOBAL MONEY PAYMENT'S FOR ALL — A verified BEP-20 digital asset on BNB Smart Chain powering a transparent, modular DeFi ecosystem with a Reserve Vault, Chainlink-compatible Price Oracle Adapter, and on-chain Market Registry.",
+  "tags": ["DeFi", "BEP-20", "BNB Chain", "Infrastructure", "Transparency"]
+}
