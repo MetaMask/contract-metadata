@@ -1,0 +1,7 @@
+{
+  "name": "nazi",
+  "decimals": 18,
+  "symbol": "NAZI",
+  "erc20": true,
+  "logo": "./icons/eip155:143/erc20:0x62e18D2D73257995F1E190c79237AE602431993e.png"
+}
