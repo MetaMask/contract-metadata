@@ -1,0 +1,7 @@
+{
+  "name": "MrNothing",
+  "decimals": 18,
+  "symbol": "MRN",
+  "erc20": true,
+  "logo": "./icons/eip155:8453/erc20:0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02.png"
+}
