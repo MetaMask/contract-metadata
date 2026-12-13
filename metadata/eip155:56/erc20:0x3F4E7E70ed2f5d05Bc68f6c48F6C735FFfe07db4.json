@@ -1,0 +1,7 @@
+{
+  "name": "Tether USD Bridged ZED20",
+  "decimals": 18,
+  "symbol": "USDT.Z",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xDIRECCION_DEL_TOKEN.png"
+}
