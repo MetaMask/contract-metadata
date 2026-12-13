@@ -1,0 +1,7 @@
+{
+  "name": "TierArc",
+  "symbol": "TIERARC",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x23a0f99B8CDe370Ec256123a2EBF03f08BAF8D25.png"
+}
