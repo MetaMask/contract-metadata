@@ -1,0 +1,7 @@
+{
+  "name": "Flash USDT",
+  "symbol": "fUSDT",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x25db76eDE40E5784467ecFb970D94b5da4999d8e.svg"
+}
