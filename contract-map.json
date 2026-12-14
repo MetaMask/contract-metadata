@@ -3985,7 +3985,7 @@
     "name": "Decentralized USD",
     "logo": "USDD.svg",
     "erc20": true,
-    "symbol": "USDD",
+    "symbol": "USDDOLD",
     "decimals": 18
   },
   "0xD33526068D116cE69F19A9ee46F0bd304F21A51f": {
