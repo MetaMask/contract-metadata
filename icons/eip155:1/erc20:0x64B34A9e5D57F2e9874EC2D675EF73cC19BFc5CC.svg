@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="250" y1="230" x2="330" y2="850"><stop offset="0" stop-color="#2145fa"/><stop offset=".5" stop-color="#0a55ff"/><stop offset=".86" stop-color="#5fdcff"/><stop offset="1" stop-color="#a9f4ff"/></linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="370" y1="850" x2="1000" y2="740"><stop offset="0" stop-color="#a9f4ff"/><stop offset=".13" stop-color="#5fdcff"/><stop offset=".38" stop-color="#0a8cff"/><stop offset=".74" stop-color="#2145fa"/></linearGradient>
+    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="400" y1="762" x2="545" y2="617"><stop offset="0" stop-color="#5fdcff"/><stop offset="1" stop-color="#2552ff"/></linearGradient>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="380" y1="370" x2="820" y2="790"><stop offset="0" stop-color="#0a86ff"/><stop offset=".45" stop-color="#0a8cff"/><stop offset=".92" stop-color="#2145fa"/></linearGradient>
+    <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="440" y1="0" x2="800" y2="0"><stop offset="0" stop-color="#0a86ff"/><stop offset=".5" stop-color="#14b4ff"/><stop offset="1" stop-color="#7af4ff"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="700" y1="495" x2="1000" y2="195"><stop offset="0" stop-color="#0a8cff"/><stop offset=".45" stop-color="#3a62ff"/><stop offset="1" stop-color="#6f6bff"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="#060d2b"/>
+  <g transform="translate(128 128) scale(0.2125) translate(-651 -494)">
+    <path fill="url(#s)" d="M369 709L499 579L583 663L455.7 790.3L420 810Z"/>
+    <path fill="url(#b)" d="M300 840L369 709L455.7 790.3A288 288 0 0 0 763 785L862 719L890 660L1014.9 660A426 426 0 0 1 290.6 831.7Z"/>
+    <path fill="url(#l)" d="M352 204A426 426 0 0 0 310.6 852.1L455.7 790.3L369 709A288 288 0 0 1 401.4 340.4Z"/>
+    <path fill="url(#d)" d="M352 204C322 236 318 310 364.2 386.2L763 785L830 840L862 719L446.5 303.5L440 172Z"/>
+    <path fill="url(#t)" d="M805 168A426 426 0 0 0 352 204L446.5 303.5A288 288 0 0 1 702 271Z"/>
+    <path fill="url(#r)" d="M656.5 455.5L985 127Q1003 190 1012 262L737.5 536.5Z"/>
+  </g>
+</svg>
