@@ -1,7 +1,7 @@
 {
-“name”: “Dirham World Halal”,
-“decimals”: 18,
-“symbol”: “DWH”,
-“erc20”: true,
-“logo”: “./icons/eip155:56/erc20:0x559e10189ECE533Bf0C289961eEff1Bb41755cb3.png”
+  "name": "Dirham World Halal",
+  "decimals": 18,
+  "symbol": "DWH",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x559e10189ECE533Bf0C289961eEff1Bb41755cb3.png"
 }
