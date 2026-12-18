@@ -1,0 +1,7 @@
+{
+  "name": "House Party Protocol",
+  "symbol": "HPP",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:8453/erc20:0xE9BB73eD2EC7B9F0BE463ce8aF24f2cF0ae7CCE6.svg"
+}
