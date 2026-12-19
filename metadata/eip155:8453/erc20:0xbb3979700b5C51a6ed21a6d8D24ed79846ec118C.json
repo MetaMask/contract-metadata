@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:8453/erc20:0xbb3979700b5C51a6ed21a6d8D24ed79846ec118C.svg",
+  "name": "Staked ZLP",
+  "symbol": "sZLP",
+  "decimals": 18,
+  "erc20": true
+}
