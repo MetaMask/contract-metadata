@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x8C4dcb1a55e50553B6a11dE297320a8615565473.png",
+  "name": "Unified Settlement Ledger Unit",
+  "symbol": "USLU",
+  "decimals": 18,
+  "erc20": true
+}
