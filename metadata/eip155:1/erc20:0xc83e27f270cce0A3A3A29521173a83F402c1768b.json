@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:1/erc20:0xc83e27f270cce0A3A3A29521173a83F402c1768b.svg",
+  "name": "Quantoz USDQ",
+  "symbol": "USDQ",
+  "decimals": 6,
+  "erc20": true
+}
