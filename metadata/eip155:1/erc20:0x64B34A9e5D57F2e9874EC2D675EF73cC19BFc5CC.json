@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:1/erc20:0x64B34A9e5D57F2e9874EC2D675EF73cC19BFc5CC.svg",
+  "name": "CrossLedger Token",
+  "symbol": "CLXT",
+  "decimals": 18,
+  "erc20": true
+}
