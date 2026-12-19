@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:5042/erc20:0x20708F45C461530469349923A32c8a5bfbe4350B.png",
+  "name": "Way-Out Gallery",
+  "symbol": "WOG",
+  "decimals": 18,
+  "erc20": true
+}
