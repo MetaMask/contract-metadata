@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x55Da0E10844E9df8F265e7e53D47a0559aa37955.png",
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 18,
+  "erc20": true
+}
