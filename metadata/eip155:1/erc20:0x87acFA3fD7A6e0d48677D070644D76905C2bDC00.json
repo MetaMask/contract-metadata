@@ -1,0 +1,7 @@
+{
+  "name": "Spacecoin",
+  "symbol": "SPACE",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:1/erc20:0x87acFA3fD7A6e0d48677D070644D76905C2bDC00.png"
+}
