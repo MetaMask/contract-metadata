@@ -1,0 +1,7 @@
+{
+  "name": "CTC",
+  "symbol": "CTC",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:1/erc20:0x8dbb837418719a478674C3398d6716971b604dD5.png"
+}
