@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x5DEe22849151b262f3a852cD62cB48a25D9c7284.png",
+  "name": "KendingCoin",
+  "symbol": "KDC",
+  "decimals": 6,
+  "erc20": true
+}
