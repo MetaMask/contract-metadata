@@ -1,0 +1,7 @@
+{
+  "name": "MEDYA TOKEN",
+  "symbol": "MEDYA",
+  "decimals": 6,
+  "erc20": true,
+  "logo": "./icons/eip155:1/erc20:0xD3a5021F9428F38142FB5Cb2C76C6Ed7C81D4a19.png"
+}
