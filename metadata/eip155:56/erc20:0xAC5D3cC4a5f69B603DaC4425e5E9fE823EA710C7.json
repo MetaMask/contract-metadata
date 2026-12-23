@@ -1,0 +1,7 @@
+{
+  "name": "TOON GG",
+  "decimals": 18,
+  "symbol": "TOON",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xAC5D3cC4a5f69B603DaC4425e5E9fE823EA710C7.svg"
+}
