@@ -1,0 +1,7 @@
+{
+  "name": "GOAT 1000",
+  "symbol": "G1000",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:8453/B07F40AD-600B-4700-AE55-71C691060C13.png"
+}
