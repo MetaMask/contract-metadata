@@ -1,0 +1,7 @@
+{
+  "name": "Deck",
+  "symbol": "DCC",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xbFfa7CCc90632c88949234b70E70f43FC5070698.png"
+}
