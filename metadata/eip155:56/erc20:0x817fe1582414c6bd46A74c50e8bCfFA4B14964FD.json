@@ -1,0 +1,7 @@
+{
+  "name": "STEPCOIN",
+  "symbol": "SPC",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x817fe1582414c6bd46A74c50e8bCfFA4B14964FD.svg"
+}
