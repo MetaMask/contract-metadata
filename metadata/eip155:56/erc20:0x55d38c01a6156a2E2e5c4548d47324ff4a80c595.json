@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x55d38c01a6156a2E2e5c4548d47324ff4a80c595.png",
+  "name": "BSC-USD",
+  "symbol": "BSC-USD",
+  "decimals": 18,
+  "erc20": true
+}
