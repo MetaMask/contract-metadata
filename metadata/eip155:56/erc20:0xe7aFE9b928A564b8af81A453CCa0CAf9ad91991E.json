@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0xe7aFE9b928A564b8af81A453CCa0CAf9ad91991E.svg",
+  "name": "GigglePad",
+  "symbol": "GPAD",
+  "decimals": 18,
+  "erc20": true
+}
