@@ -1,0 +1,7 @@
+{
+  "name": "MIYA",
+  "decimals": 8,
+  "symbol": "MIYA",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xeb02D114DED45F5e8C1d46A3041F6b693Da890EC.svg"
+}
