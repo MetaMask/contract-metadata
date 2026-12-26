@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:4663/erc20:0x747f575121848EEBcdaB78f78BdB24Ee99cE76bC.png",
+  "name": "Heist City",
+  "symbol": "HEIST",
+  "decimals": 18,
+  "erc20": true
+}
