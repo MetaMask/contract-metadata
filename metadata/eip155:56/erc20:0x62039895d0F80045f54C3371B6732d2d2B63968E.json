@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x62039895d0F80045f54C3371B6732d2d2B63968E.svg",
+  "name": "JetBit",
+  "symbol": "JET",
+  "decimals": 18,
+  "erc20": true
+}
