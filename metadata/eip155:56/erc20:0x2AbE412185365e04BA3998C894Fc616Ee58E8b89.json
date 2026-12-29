@@ -1,0 +1,7 @@
+{
+  "name": "Vestria",
+  "symbol": "VRIA",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x2AbE412185365e04BA3998C894Fc616Ee58E8b89.png"
+}
