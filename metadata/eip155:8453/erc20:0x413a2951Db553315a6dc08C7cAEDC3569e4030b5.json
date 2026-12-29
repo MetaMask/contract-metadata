@@ -1,0 +1,7 @@
+{
+  "name": "Paraphernalia V2",
+  "decimals": 18,
+  "symbol": "PRPH",
+  "erc20": true,
+  "logo": "./icons/eip155:8453/erc20:0x413a2951Db553315a6dc08C7cAEDC3569e4030b5.png"
+}
