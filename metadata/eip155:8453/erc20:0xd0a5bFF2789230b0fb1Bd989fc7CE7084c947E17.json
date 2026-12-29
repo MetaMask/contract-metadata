@@ -1,0 +1,7 @@
+{
+    "name":  "Satori",
+    "decimals":  18,
+    "symbol":  "SATORI",
+    "erc20":  true,
+    "logo":  "./icons/eip155:8453/erc20:0xd0a5bFF2789230b0fb1Bd989fc7CE7084c947E17.png"
+}
