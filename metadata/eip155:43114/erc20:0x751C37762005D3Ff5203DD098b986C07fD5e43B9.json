@@ -1,0 +1,7 @@
+{
+  "name": "Cuprium",
+  "decimals": 18,
+  "symbol": "CUPRM",
+  "erc20": true,
+  "logo": "./icons/eip155:43114/erc20:0x751C37762005D3Ff5203DD098b986C07fD5e43B9.png"
+}
