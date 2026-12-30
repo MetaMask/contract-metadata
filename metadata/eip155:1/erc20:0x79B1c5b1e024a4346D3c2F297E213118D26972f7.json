@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:1/erc20:0x79B1c5b1e024a4346D3c2F297E213118D26972f7.svg",
+  "name": "sUSD8",
+  "symbol": "sUSD8",
+  "decimals": 18,
+  "erc20": true
+}
