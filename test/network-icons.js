@@ -1,4 +1,6 @@
 const test = require('tape');
+const fs = require('fs');
+const path = require('path');
 const {
   listNetworkIcons,
   validateNetworkIcon,
@@ -15,6 +17,36 @@ test('every network icon is a safe .svg named by a CAIP-2 chain ID', function (t
   for (const fileName of listNetworkIcons()) {
     const errors = validateNetworkIcon(fileName);
     t.deepEqual(errors, [], `network-icons/${fileName}`);
+  }
+  t.end();
+});
+
+test('network icons with filter effects (drop shadows, blurs) are rejected', function (t) {
+  const fileName = 'eip155:999999999.svg';
+  const file = path.join(__dirname, '..', 'network-icons', fileName);
+  const svg = (body) =>
+    `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">${body}</svg>`;
+  try {
+    fs.writeFileSync(file, svg('<rect width="256" height="256"/>'));
+    t.deepEqual(validateNetworkIcon(fileName), [], 'flat icon is valid');
+    fs.writeFileSync(
+      file,
+      svg(
+        '<g filter="url(#f)"><rect width="256" height="256"/></g>' +
+          '<defs><filter id="f" filterUnits="userSpaceOnUse"><feOffset dy="3"/><feGaussianBlur stdDeviation="2"/></filter></defs>',
+      ),
+    );
+    t.ok(
+      validateNetworkIcon(fileName).some((e) => e.includes('<filter>')),
+      'drop shadow is rejected',
+    );
+    fs.writeFileSync(file, svg('<g style="filter: drop-shadow(0 1px 2px #000)"/>'));
+    t.ok(
+      validateNetworkIcon(fileName).some((e) => e.includes('CSS filter')),
+      'CSS filter is rejected',
+    );
+  } finally {
+    fs.rmSync(file, { force: true });
   }
   t.end();
 });

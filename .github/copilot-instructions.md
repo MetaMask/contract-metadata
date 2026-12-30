@@ -88,8 +88,11 @@ npm run asset:list -- --namespace "eip155:137"
 1. **Add or update** an asset using `npm run asset:set`
 2. **Verify** the changes using `npm run asset:verify`
 3. **Rebuild** the contract-map.json: `node buildindex.js`
-4. **Review** the changes in git
-5. **Commit and push** your changes
+4. **Check the icons** before every commit, push or PR (CI runs the same checks and fails the PR otherwise):
+   - `yarn network-icons:verify` when touching `network-icons/`. It also rejects SVG filter effects (`<filter>`, `<fe...>`, `filter=`, CSS `filter:`): drop shadows and blurs render as a garbled glyph in MetaMask Mobile (react-native-svg on Android), as happened with the Monad logo. Flatten the icon (remove the effect and re-export as plain paths). Token icons in `icons/` and `images/` are served to the app as PNG, so they are not covered.
+   - `yarn test` for the full suite
+5. **Review** the changes in git
+6. **Commit and push** your changes
 
 ### File Structure
 
