@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:1/erc20:0x8dF723295214Ea6f21026eeEb4382d475f146F9f.svg",
+  "name": "Quantoz EURQ",
+  "symbol": "EURQ",
+  "decimals": 6,
+  "erc20": true
+}
