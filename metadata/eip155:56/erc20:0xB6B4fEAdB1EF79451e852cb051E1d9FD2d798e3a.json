@@ -1,0 +1,7 @@
+{
+  "name": "bStocks 四股 Vault",
+  "symbol": "BST4",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xB6B4fEAdB1EF79451e852cb051E1d9FD2d798e3a.png"
+}
