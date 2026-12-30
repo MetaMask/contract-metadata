@@ -1,0 +1,7 @@
+{
+  "name": "First Digital USD",
+  "symbol": "FDUSD",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:1/erc20:0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409.svg"
+}
