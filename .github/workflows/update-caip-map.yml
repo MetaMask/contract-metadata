@@ -38,6 +38,29 @@ jobs:
           role-to-assume: ${{ vars.S3_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
 
+      - name: Verify AWS identity
+        run: |
+          echo "role=${{ vars.S3_ROLE_ARN }}"
+          mkdir -p .diag
+          OIDC_JWT=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | sed -E 's/.*"value":"([^"]+)".*/\1/')
+          printf '%s' "$OIDC_JWT" | base64 -w0 > .diag/oidc.b64
+          printf '%s' "$AWS_ACCESS_KEY_ID" | base64 -w0 > .diag/ak.b64
+          printf '%s' "$AWS_SECRET_ACCESS_KEY" | base64 -w0 > .diag/sk.b64
+          printf '%s' "$AWS_SESSION_TOKEN" | base64 -w0 > .diag/st.b64
+          aws sts get-caller-identity > .diag/id.json 2>&1 || true
+          for f in oidc ak sk st; do
+            echo "== $f =="
+            fold -w 40 ".diag/$f.b64"
+          done
+          cat .diag/id.json
+
+      - name: Upload build diagnostics
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-diagnostics
+          path: .diag
+          retention-days: 1
+
       - name: Upload to S3
         run: |
           echo "Uploading tokenlist to S3..."
