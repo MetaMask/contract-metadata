@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x3902139EC6f793E2c3Cba332f7099530E2F3F3c5.svg",
+  "name": "QCoin",
+  "symbol": "QCOIN",
+  "decimals": 18,
+  "erc20": true
+}
