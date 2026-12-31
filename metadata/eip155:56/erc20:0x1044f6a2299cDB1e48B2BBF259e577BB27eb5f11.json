@@ -1,0 +1,7 @@
+{
+  "logo": "./icons/eip155:56/erc20:0x1044f6a2299cDB1e48B2BBF259e577BB27eb5f11.png",
+  "name": "QUANTUM",
+  "symbol": "QTM",
+  "decimals": 18,
+  "erc20": true
+}
