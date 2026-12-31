@@ -1,0 +1,7 @@
+{
+  "name": "NOVA",
+  "decimals": 18,
+  "symbol": "NVA",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x3543D33d0E626Bfafcb8c9392105c20E1B227b51.png"
+}
