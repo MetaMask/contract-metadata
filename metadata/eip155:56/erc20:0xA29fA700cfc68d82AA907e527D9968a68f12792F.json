@@ -1,0 +1,8 @@
+{
+  "name": "IRON GOAT Coin",
+  "decimals": 18,
+  "symbol": "GOAT",
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0xA29fA700cfc68d82AA907e527D9968a68f12792F.png"
+}
+
